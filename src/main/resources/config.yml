@@ -1,0 +1,5 @@
+# Minimal configuration starter.
+# Replace these examples with settings that have a real purpose in your plugin.
+
+settings:
+  debug: false
