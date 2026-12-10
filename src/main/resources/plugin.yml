@@ -1,0 +1,15 @@
+name: PrimeTemplate
+version: '1.0.0'
+main: corp.prime.template.PrimeTemplatePlugin
+api-version: '1.20.6'
+author: PrimeDev
+description: Minimal starter plugin for the PRIME ecosystem.
+
+# Declare commands and permissions only when they are implemented.
+# Keep this version synchronized with pom.xml.
+#
+# softdepend:
+#   - PrimeAPI
+#
+# Do not add folia-supported: true until region/thread safety is implemented
+# and verified on a real Folia server.
